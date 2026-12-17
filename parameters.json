@@ -1,0 +1,13 @@
+{
+  "carton_internal_mm": [450, 330, 540],
+  "boxes": [
+    {"name": "Filament", "quantity": 9, "external_mm": [210, 210, 70]},
+    {"name": "Large filament kit", "quantity": 1, "external_mm": [295, 220, 230]},
+    {"name": "AMS HT", "quantity": 1, "external_mm": [348, 312, 196]}
+  ],
+  "cp_sat": {
+    "num_search_workers": 1,
+    "random_seed": 1,
+    "linearization_level": 0
+  }
+}

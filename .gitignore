@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+reproduced.csv
+arrangement.html
+arrangement.json
+*.[pP][dD][fF]
+*.[dD][oO][cC][xX]
+*.[zZ][iI][pP]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[hH][eE][iI][cC]

@@ -1,0 +1,8 @@
+Carton (450, 330, 540) mm. Mark one residue per axis modulo 70.
+Allowed residues: 50 to 69 inclusive.
+Checked 8000 grids: min=168, max=168 marked cells.
+Filament (210, 210, 70) mm: 9 x product(3, 3, 1) = at least 81 cells.
+Large filament kit (295, 220, 230) mm: 1 x product(4, 3, 3) = at least 36 cells.
+AMS HT (348, 312, 196) mm: 1 x product(5, 4, 3) = at least 60 cells.
+Marked cells required: >= 177; available: <= 168.
+INFEASIBLE: disjoint boxes cannot share a marked cell.

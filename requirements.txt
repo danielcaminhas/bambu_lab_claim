@@ -1,0 +1,3 @@
+ortools==9.14.6206
+# Required only for an interactive plot if a feasible layout is returned.
+plotly==6.5.0

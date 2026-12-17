@@ -1,0 +1,3 @@
+* text=auto
+# Preserve the original CSV, including its CRLF record endings.
+orientation_checks.CSV -text whitespace=cr-at-eol
