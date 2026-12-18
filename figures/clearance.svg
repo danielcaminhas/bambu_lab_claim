@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="498" viewBox="0 0 960 498" role="img" aria-labelledby="title desc">
+  <title id="title">Separation of the two large boxes</title>
+  <desc id="desc">Of 24 orientation pairs, 12 cannot separate on any axis, 4 can separate on x and 8 on z. Each pair accounts for 55 CSV rows.</desc>
+  <g font-family="Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+  <rect x="0" y="0" width="960" height="498" rx="12" fill="#0c1828"/>
+  <text x="32" y="41" text-anchor="start" font-size="25" fill="#f1f6ff" font-weight="700">Separation of the two large boxes</text>
+  <text x="928" y="39" text-anchor="end" font-size="15" fill="#60e1c3" font-weight="700">FIG.  02</text>
+  <text x="32" y="68" text-anchor="start" font-size="16" fill="#c7d7ea">Kit orientations are rows; AMS HT orientations are columns. Entries give the largest axial slack in mm.</text>
+  <text x="32" y="114" text-anchor="start" font-size="16" fill="#a9bdd3" font-weight="700">Kit (x, y, z)</text>
+  <text x="300" y="114" text-anchor="middle" font-size="16.5" fill="#f1f6ff" font-weight="700">196 &#215; 312 &#215; 348</text>
+  <text x="480" y="114" text-anchor="middle" font-size="16.5" fill="#f1f6ff" font-weight="700">312 &#215; 196 &#215; 348</text>
+  <text x="660" y="114" text-anchor="middle" font-size="16.5" fill="#f1f6ff" font-weight="700">348 &#215; 196 &#215; 312</text>
+  <text x="840" y="114" text-anchor="middle" font-size="16.5" fill="#f1f6ff" font-weight="700">348 &#215; 312 &#215; 196</text>
+  <text x="32" y="159" text-anchor="start" font-size="16.5" fill="#f1f6ff" font-weight="700">220 &#215; 230 &#215; 295</text>
+  <rect x="212" y="131" width="175" height="44" rx="5" fill="#123e3f"/>
+  <text x="300" y="160" text-anchor="middle" font-size="19" fill="#60e1c3" font-weight="700">+34  (x)</text>
+  <rect x="392" y="131" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="480" y="160" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;82</text>
+  <rect x="572" y="131" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="660" y="160" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;67</text>
+  <rect x="752" y="131" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="840" y="160" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+49  (z)</text>
+  <text x="32" y="208" text-anchor="start" font-size="16.5" fill="#f1f6ff" font-weight="700">220 &#215; 295 &#215; 230</text>
+  <rect x="212" y="180" width="175" height="44" rx="5" fill="#123e3f"/>
+  <text x="300" y="209" text-anchor="middle" font-size="19" fill="#60e1c3" font-weight="700">+34  (x)</text>
+  <rect x="392" y="180" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="480" y="209" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;38</text>
+  <rect x="572" y="180" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="660" y="209" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;2</text>
+  <rect x="752" y="180" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="840" y="209" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+114  (z)</text>
+  <text x="32" y="257" text-anchor="start" font-size="16.5" fill="#f1f6ff" font-weight="700">230 &#215; 220 &#215; 295</text>
+  <rect x="212" y="229" width="175" height="44" rx="5" fill="#123e3f"/>
+  <text x="300" y="258" text-anchor="middle" font-size="19" fill="#60e1c3" font-weight="700">+24  (x)</text>
+  <rect x="392" y="229" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="480" y="258" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;86</text>
+  <rect x="572" y="229" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="660" y="258" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;67</text>
+  <rect x="752" y="229" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="840" y="258" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+49  (z)</text>
+  <text x="32" y="306" text-anchor="start" font-size="16.5" fill="#f1f6ff" font-weight="700">230 &#215; 295 &#215; 220</text>
+  <rect x="212" y="278" width="175" height="44" rx="5" fill="#123e3f"/>
+  <text x="300" y="307" text-anchor="middle" font-size="19" fill="#60e1c3" font-weight="700">+24  (x)</text>
+  <rect x="392" y="278" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="480" y="307" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;28</text>
+  <rect x="572" y="278" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="660" y="307" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+8  (z)</text>
+  <rect x="752" y="278" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="840" y="307" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+124  (z)</text>
+  <text x="32" y="355" text-anchor="start" font-size="16.5" fill="#f1f6ff" font-weight="700">295 &#215; 220 &#215; 230</text>
+  <rect x="212" y="327" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="300" y="356" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;38</text>
+  <rect x="392" y="327" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="480" y="356" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;38</text>
+  <rect x="572" y="327" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="660" y="356" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;2</text>
+  <rect x="752" y="327" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="840" y="356" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+114  (z)</text>
+  <text x="32" y="404" text-anchor="start" font-size="16.5" fill="#f1f6ff" font-weight="700">295 &#215; 230 &#215; 220</text>
+  <rect x="212" y="376" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="300" y="405" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;28</text>
+  <rect x="392" y="376" width="175" height="44" rx="5" fill="#412631"/>
+  <text x="480" y="405" text-anchor="middle" font-size="19" fill="#ff9e93" font-weight="700">&#8722;28</text>
+  <rect x="572" y="376" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="660" y="405" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+8  (z)</text>
+  <rect x="752" y="376" width="175" height="44" rx="5" fill="#193655"/>
+  <text x="840" y="405" text-anchor="middle" font-size="19" fill="#86baff" font-weight="700">+124  (z)</text>
+  <path d="M32 441 L928 441" stroke="#31465c" stroke-width="1"/>
+  <rect x="32" y="462" width="13" height="13" rx="3" fill="#ff9e93"/>
+  <text x="55" y="475" text-anchor="start" font-size="16" fill="#c7d7ea" font-weight="700">12 pairs: no separating axis</text>
+  <rect x="386" y="462" width="13" height="13" rx="3" fill="#60e1c3"/>
+  <text x="409" y="475" text-anchor="start" font-size="16" fill="#c7d7ea" font-weight="700">4 pairs: x only</text>
+  <rect x="656" y="462" width="13" height="13" rx="3" fill="#86baff"/>
+  <text x="679" y="475" text-anchor="start" font-size="16" fill="#c7d7ea" font-weight="700">8 pairs: z only</text>
+  </g>
+</svg>
